@@ -1,6 +1,4 @@
-# Transfer Object Generator
-
-## Technology Stack
+# Technology Stack
 - PHP 8.4 property hooks
 - FixedArray as a main storage
 - Fibers
