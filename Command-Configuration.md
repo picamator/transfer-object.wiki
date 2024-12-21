@@ -1,5 +1,4 @@
-TO Generator command requires path to configuration file. 
-Configuration file is a `YML` file like
+TO Generator command requires path to `YML` configuration file. 
 
 ```yml
 generator:
