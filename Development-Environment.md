@@ -1,61 +1,62 @@
 # Docker
 The Transfer Object (TO) repository includes Docker with a container named `transfer-object-php`.
+Shell script `docker/sdk` wrap up nessesary commands.
 
-In order to start work with TO please install [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) first.
+To see all Docker SDK areguments execute command
+```shell
+docker/sdk
+```
 
 # Project Installation
-1. Build Containers
+In order to start work with TO please install [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) first.
 
+1. Build Containers
 ```shell
-docker compose build
-````
+docker/sdk build
+```
 
 2. Run container in background
-
 ```shell
-docker compose up -d
+docker/sdk start
 ````
 
 3. Install composer's dependencies
 
 ```shell
-docker exec -i transfer-object-php-8.4 composer install
-````
+docker/sdk composer install
+```
 
 4. Install [CaptainHooks](https://github.com/captainhookphp/captainhook)
 ```shell
-docker exec -i transfer-object-php-8.4 composer captainhook install --only-enabled --run-mode=docker --run-exec="docker exec -i transfer-object-php-8.4
-````
+docker/sdk hook-install
+```
 
 5. Check installed CaptainsHooks
-
 ```shell
-docker exec -i transfer-object-php-8.4 composer captainhook config:info
-````
+docker/sdk hook config:info
+```
 
 # PHPUnit
 [PHPUnit](https://github.com/sebastianbergmann/phpunit) runs automatically as a pre-commit hook.
 To start it manually, the following commands should be executed.
 
 ```shell
-docker exec -i transfer-object-php-8.4 composer phpunit
-````
+docker/sdk phpunit
+```
 
 # PHPStan
 [PHPStan](https://github.com/phpstan/phpstan) runs as a pre-commit hook. To start it manually, the following commands should be executed.
 
 ```shell
-docker exec -i transfer-object-php-8.4 composer phpstan
-````
+docker/sdk phpstan
+```
 
 # Generate internally used TOs
-
 ```shell
-docker exec -i transfer-object-php-8.4 composer generate-transfer -- -c /home/transfer/transfer-object/config/generator.yml
+docker/sdk generate-to
 ```
 
 # Generate Samepls TOs
-
 ```shell
-docker exec -i transfer-object-php-8.4 composer generate-transfer -- -c /home/transfer/transfer-object/doc/Samples/config/generator.yml
+docker/sdk generate-samples-to
 ```
