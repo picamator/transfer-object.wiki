@@ -2,7 +2,7 @@
 The Transfer Object (TO) repository includes Docker with a container named `transfer-object-php`.
 Shell script `docker/sdk` wrap up nessesary commands.
 
-To see all Docker SDK areguments execute command
+To see all available Docker SDK arguments, please run
 ```shell
 docker/sdk
 ```
@@ -53,10 +53,10 @@ docker/sdk phpstan
 
 # Generate internally used TOs
 ```shell
-docker/sdk generate-to
+docker/sdk to-generate
 ```
 
 # Generate Samepls TOs
 ```shell
-docker/sdk generate-samples-to
+docker/sdk to-samples-generate
 ```
