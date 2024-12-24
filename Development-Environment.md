@@ -1,8 +1,7 @@
 # Docker
-The Transfer Object (TO) repository includes Docker with a container named `transfer-object-php`.
-Shell script `docker/sdk` wrap up nessesary commands.
+Transfer Object (TO) repository includes development environemnt with Docker SDK shell script.
 
-To see all available Docker SDK arguments, please run
+Running command bellow shows all availabile commands and arguments e.g. phpunit, phpstan etc.
 ```shell
 docker/sdk
 ```
@@ -36,27 +35,21 @@ docker/sdk hook-install
 docker/sdk hook config:info
 ```
 
-# PHPUnit
-[PHPUnit](https://github.com/sebastianbergmann/phpunit) runs automatically as a pre-commit hook.
-To start it manually, the following commands should be executed.
+# XDebug
+Xdebug is truned off by default in order to turn it on:
 
+1. Stop container
 ```shell
-docker/sdk phpunit
+docker/sdk stop
 ```
 
-# PHPStan
-[PHPStan](https://github.com/phpstan/phpstan) runs as a pre-commit hook. To start it manually, the following commands should be executed.
-
+2. Rebuild with option `-x`
 ```shell
-docker/sdk phpstan
+docker/sdk -x build
 ```
 
-# Generate internally used TOs
+3. Start container
 ```shell
-docker/sdk to-generate
+docker/sdk start
 ```
 
-# Generate Samepls TOs
-```shell
-docker/sdk to-samples-generate
-```
