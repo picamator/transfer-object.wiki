@@ -1,54 +1,56 @@
 # Docker
-Transfer Object (TO) repository includes development environemnt with Docker SDK shell script.
+The Transfer Object (TO) repository includes a development environment facilitated by a Docker SDK shell script.
 
-Running command bellow shows all availabile commands and arguments e.g. phpunit, phpstan etc.
+To view all available commands and arguments (e.g., `phpunit`, `phpstan`, etc.), run the following command:
 ```shell
 docker/sdk
 ```
 
 # Project Installation
-In order to start work with TO please install [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) first.
+To begin working with the Transfer Object (TO) project, please ensure you have [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) installed on your system.
 
-1. Build Containers
+Follow these steps to set up the project:
+
+1. **Build Containers:**
 ```shell
 docker/sdk build
 ```
 
-2. Run container in background
+2. **Run Container in Background:**
 ```shell
 docker/sdk start
 ````
 
-3. Install composer's dependencies
-
+3. **Install Composer Dependencies:**
 ```shell
 docker/sdk composer install
 ```
 
-4. Install [CaptainHooks](https://github.com/captainhookphp/captainhook)
+4. **Install CaptainHook:**
+[CaptainHook](https://github.com/captainhookphp/captainhook) is a Git hook library for PHP projects.
 ```shell
 docker/sdk hook-install
 ```
 
-5. Check installed CaptainsHooks
+5. **Verify CaptainHook Installation:**
 ```shell
 docker/sdk hook config:info
 ```
 
-# XDebug
-Xdebug is truned off by default in order to turn it on:
+# Xdebug Configuration
+Xdebug is disabled by default. To enable Xdebug, follow these steps:
 
-1. Stop container
+1. **Stop Container:**
 ```shell
 docker/sdk stop
 ```
 
-2. Rebuild with option `-x`
+2. **Rebuild with Xdebug Enabled:**
 ```shell
 docker/sdk -x build
 ```
 
-3. Start container
+3. **Start the Container:**
 ```shell
 docker/sdk start
 ```
