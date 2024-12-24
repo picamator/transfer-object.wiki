@@ -1,11 +1,12 @@
-# Structure
-The TO defintion is an `YML` file, that can contain one or many definitions.
+# Definition Structure
 
- - Each root level is a new TO name
- - Second level is a property name
- - Third level is a property type supporting only two keys `type` and `collectionType`
+The Transfer Object (TO) definition is a YML file that can contain one or multiple definitions.
 
-For instance
+* Each root level represents a new TO name.
+* The second level represents property names.
+* The third level represents the property type, supporting two keys: type and collectionType.
+
+## Example
 ```yml
 Customer:
     firstName:
@@ -15,7 +16,8 @@ Customer:
 ```
 
 # Type
-Definition key `type` supports following PHP BuildIn Types
+
+The `type` key supports the following PHP built-in types:
 
 1. `bool`
 2. `true`
@@ -27,17 +29,22 @@ Definition key `type` supports following PHP BuildIn Types
 8. `ArrayObject`
 9. `iterable` 
 
-Addtionally `type` can include dependent TO name written without prefix `Transfer`.
+Additionally, the `type` key can include the name of a dependent TO (without the  `Transfer` prefix).
 
-# CollectionType
-Definition key `collectionType` shold include TO anme without prefix `Transfer`.
+# Collection Type
+
+The `collectionType` key should include the TO name without the Transfer prefix.
 
 # Reserved Properties
-Property `_data` is reserved and can not be used in any TOs.
+
+The property `_data` is reserved and cannot be used in any TO definitions.
 
 # Nullable
-All properties exept `ArrayObject`, `array` and collections can be `null`.
+
+All properties except `ArrayObject`, `array`, and collections can be `null.
 
 # Union Types
-Unition Types e.g. `string|bool` is not supported.
+
+Union types, such as `string|bool`, are not supported.
+
 
