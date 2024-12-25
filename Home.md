@@ -18,6 +18,5 @@ The TO Generator leverages modern PHP features and best practices, including:
 
 - **Generate Transfer Objects:** automatically generate TOs from `YML` definitions.
 - **Generate Definitions:** automatically generate TOs Definitions from well structured array.
-- **Configuration Flexibility:** easily configure TO generation using a structured configuration file.
+- **Supported Types:** BakedEnums, PHP BuildIn Types, TO Collections, and embeded TOs.
 - **Docker Environment:** includes a Docker-based development environment for easy setup and use.
-- **Comprehensive Integration:** integrates with tools like Composer, PHPStan, PHPUnit, and CaptainHook for a complete development workflow.
