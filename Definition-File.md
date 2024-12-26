@@ -28,7 +28,6 @@ The `type` key supports the following PHP built-in types:
 6. `string`
 7. `array`
 8. `ArrayObject`
-9. `iterable` 
 
 Additionally, the `type` key can include the name of a dependent TO (without the  `Transfer` prefix).
 
