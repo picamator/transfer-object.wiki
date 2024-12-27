@@ -12,7 +12,7 @@ The TO Generator leverages modern PHP features and best practices, including:
 - **`FixedArray`:** uses FixedArray for efficient memory usage as the main storage.
 - **`Fibers`:** implements fibers for interruptible execution.
 -  **`Attributes`:** uses PHP attributes for TO metadata.
-- **`Interfaces`:** implements standard interfaces such as `IteratorAggregate`, `JsonSerializable`, `Serializable`, and `Countable`.
+- **`Interfaces`:** implements standard interfaces such as `IteratorAggregate`, `JsonSerializable`, and `Countable`.
 
 # Key Features
 
