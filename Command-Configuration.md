@@ -3,9 +3,11 @@ The TO Generator command requires a path to a YML configuration file. Below is c
 ```yml
 generator:
   transferNamespace: "Picamator\\TransferObject\\Generated"
-  transferPath: "/home/transfer/transfer-object/src/TransferObject/Generated"
-  definitionPath: "/home/transfer/transfer-object/config/definition"
+  transferPath: "${PROJECT_ROOT}/transfer-object/src/TransferObject/Generated"
+  definitionPath: "${PROJECT_ROOT}/transfer-object/config/definition"
 ```
+
+where `${PROJECT_ROOT}` replaced automatically by environemnt variable `PROJECT_ROOT` representing application root directory.
 
 ## Configuration Keys
 
