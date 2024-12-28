@@ -11,33 +11,28 @@ To begin working with the Transfer Object (TO) project, please ensure you have [
 
 Follow these steps to set up the project:
 
-1. **Copy environment file:**
-```shell
-cp .env.example .env
-```
-
-2. **Build Containers:**
+1. **Build Containers:**
 ```shell
 docker/sdk build
 ```
 
-3. **Run Container in Background:**
+2. **Run Container in Background:**
 ```shell
 docker/sdk start
 ````
 
-4. **Install Composer Dependencies:**
+3. **Install Composer Dependencies:**
 ```shell
 docker/sdk composer install
 ```
 
-5. **Install CaptainHook:**
+4. **Install CaptainHook:**
 [CaptainHook](https://github.com/captainhookphp/captainhook) is a Git hook library for PHP projects.
 ```shell
 docker/sdk hook-install
 ```
 
-6. **Verify CaptainHook Installation:**
+5. **Verify CaptainHook Installation:**
 ```shell
 docker/sdk hook config:info
 ```
