@@ -1,21 +1,21 @@
-Additionally to TO consloe command there are Facade Interfaces to be used directly in your project or snippets.
+In addition to the Transfer Object (TO) console command, there are Facade Interfaces that can be used directly in your project or scripts.
 
 # Transfer Object Generator
 
-TO Generator is desined to use [console command](https://github.com/picamator/transfer-object/wiki/Command-Configuration).
+The Transfer Object Generator is typically used via the [console command](https://github.com/picamator/transfer-object/wiki/Command-Configuration). However, in some cases, such as testing, you may need to run custom scripts. For this purpose, you can use the  `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface`.
 
-But some cases e.g. testing require running custom script, for that purpose 
-facade interface `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface` can be used.
+## Important Note
 
-> All methods require to run `loadConfig` first.
-> Load configuration is neesesary to allow inject configuration context into TO Generator modules, otherwise it is need to pass configuration from argument to argument, from object to object.
+Before using any methods, you must run `loadConfig` to load the configuration. This step is necessary to inject the configuration context into the TO Generator modules, avoiding the need to pass configuration through multiple arguments and objects.
 
-| Method name | Description|
+## Methods
+
+|||
 | ---| ---|
-| `getTransferGenerator`| Generates TO one by one iterating over `Generator`. Each iterated items includes details wherever TO was generated sucessfully or not, `TransferGeneratorTransfer.validator.isValid`. TO generation is not stopped on error. |
-| `getTransferGeneratorFiber`| Similar to the `getTransferGenerator` but based on `Fiber`. It is mosly usefull for console commands.|
-| `generateTransfers`| Generates Transfers or fail, each error rises exeption and stop generation process. It is usefull for quick solutions without need to take care about error handling. |
-| `loadConfig`| Load TO configuration by provided path. |
+| `getTransferGenerator`| Generates TOs iteratively. Each iteration provides details on whether the TO was generated successfully (`TransferGeneratorTransfer.validator.isValid`). The generation process does not stop on errors. |
+| `getTransferGeneratorFiber`| Similar to `getTransferGenerator` but based on Fiber. This method is mostly useful for console commands.|
+| `generateTransfers`| Generates TOs and stops the process if any error occurs, raising an exception. This method is useful for quick solutions when you don't need to handle errors manually. |
+| `loadConfig`| Loads the TO configuration from the provided path. |
 
 
 ## Example Usage
@@ -23,23 +23,24 @@ facade interface `Picamator\TransferObject\TransferGenerator\TransferGeneratorFa
 ```php
 $transferGeneratorFacade = new TransferGeneratorFacade();
 
-// ----- Load Configuration
+// Load Configuration
 $configPath = 'path-to-configuraration';
 $configTransfer = $transferGeneratorFacade->loadConfig($configPath);
 
-// ----- Generate Transfer Objects
+// Generate Transfer Objects
 $transferGeneratorFacade->generateTransfers();
 
 ```
 
 # Definition Generator
 
-To help writing TO defintions - facade `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface` can be used.
-It allows to create TO definitions based on array, e.g. decoded JSON API Response.
+To assist with writing TO definitions, you can use the `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface`. This interface allows you to create TO definitions based on arrays, such as decoded JSON API responses.
 
-| Method name | Description|
+## Methods
+
+|||
 | ---| ---|
-| `generateDefinitions` | Generate PO defintions files. Argument method is a TO `DefinitionGeneratorTransfer` with two properties: `content`, where array blueprint and class name are stored; `definitionPath`, path where to save generated definition; |
+| `generateDefinitions` | Generates PO definition files. This method takes a TO `DefinitionGeneratorTransfer` object with two properties: `content` (an array blueprint and class name) and `definitionPath` (the path where the generated definitions will be saved). |
 
 
 ## Example Usage
