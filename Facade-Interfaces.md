@@ -10,7 +10,7 @@ Before using any methods, you must run `loadConfig` to load the configuration. T
 
 ## Methods
 
-|||
+| Method Name | Description |
 | ---| ---|
 | `getTransferGenerator`| Generates TOs iteratively. Each iteration provides details on whether the TO was generated successfully (`TransferGeneratorTransfer.validator.isValid`). The generation process does not stop on errors. |
 | `getTransferGeneratorFiber`| Similar to `getTransferGenerator` but based on Fiber. This method is mostly useful for console commands.|
@@ -38,7 +38,7 @@ To assist with writing TO definitions, you can use the `Picamator\TransferObject
 
 ## Methods
 
-|||
+| Method Name | Description |
 | ---| ---|
 | `generateDefinitions` | Generates PO definition files. This method takes a TO `DefinitionGeneratorTransfer` object with two properties: `content` (an array blueprint and class name) and `definitionPath` (the path where the generated definitions will be saved). |
 
