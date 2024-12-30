@@ -6,8 +6,7 @@ Visualising is based on [C4 model](https://c4model.com/) (Context, Containers, C
 
 # Containers
 
-![transfer-object-c4-Container drawio](https://github.com/user-attachments/assets/f9252b26-4cb0-4eeb-9471-d3918cefe6d7)
-
+![transfer-object-c4-Container drawio](https://github.com/user-attachments/assets/5c70f55c-e7ec-40b4-9f4d-52e785778c59)
 
 # References
 
