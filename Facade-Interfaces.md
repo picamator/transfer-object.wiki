@@ -36,10 +36,27 @@ $transferGeneratorFacade->generateTransfers();
 
 # Definition Generator
 
-Table bellow discribes interface `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface` methods.
+To help writing TO defintion facade `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface` can be used.
+It allows to create TO definition based on array, e.g. decoded API Response.
 
-in-progress
+| Method name | Description|
+| ---| ---|
+| `generateDefinitions` | Generate PO defintions files. Argument method is a TO `DefinitionGeneratorTransfer` with two properties: `content`, where array blueprint and class name are stored; `definitionPath`, path where to save generated definition; |
+
 
 ## Example Usage
 
-in-progress
+```php
+
+$generatorTransfer = new DefinitionGeneratorTransfer()
+    ->fromArray([
+        DefinitionGeneratorTransfer::DEFINITION_PATH => 'path-where-to-save-definitions',
+        DefinitionGeneratorTransfer::CONTENT => [
+            DefinitionGeneratorContentTransfer::CLASS_NAME => 'content-data-root-class-name',
+            DefinitionGeneratorContentTransfer::CONTENT => [], // content-data
+        ],
+    ]);
+
+$generatedDefinitions = new DefinitionGeneratorFacade()->generateDefinitions($generatorTransfer);
+
+```
