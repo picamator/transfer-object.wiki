@@ -65,13 +65,15 @@ Merchant:
     enumType: '\Picamator\Doc\Samples\TransferObject\Enum\CountryEnum'
 ```
 
-# Reserved Properties
+# Not Nullable
 
-The property `_data` is reserved and cannot be used in any TO definitions.
+Following built-in types are not nullable:
 
-# Nullable
+1. `ArrayObject`
+2. `array`
 
-All properties except `ArrayObject`, `array`, and collections can be `null`.
+TO collections are not nullable as well.
+
 
 # Union Types
 
