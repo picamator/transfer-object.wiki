@@ -4,31 +4,19 @@ In addition to the Transfer Object (TO) console command, there are Facade Interf
 
 The Transfer Object Generator is typically used via the [console command](https://github.com/picamator/transfer-object/wiki/Command-Configuration). However, in some cases, such as testing, you may need to run custom scripts. For this purpose, you can use the  `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface`.
 
-## Important Note
-
-Before using any methods, you must run `loadConfig` to load the configuration. This step is necessary to inject the configuration context into the TO Generator modules, avoiding the need to pass configuration through multiple arguments and objects.
-
 ## Methods
 
 | Method Name | Description |
 | ---| ---|
-| `getTransferGenerator`| Generates TOs iteratively. Each iteration provides details on whether the TO was generated successfully (`TransferGeneratorTransfer.validator.isValid`). The generation process does not stop on errors. |
-| `getTransferGeneratorFiber`| Similar to `getTransferGenerator` but based on Fiber. This method is mostly useful for console commands.|
-| `generateTransfers`| Generates TOs and stops the process if any error occurs, raising an exception. This method is useful for quick solutions when you don't need to handle errors manually. |
-| `loadConfig`| Loads the TO configuration from the provided path. |
-
+| `getTransferGeneratorFiber`|  Generates TOs iteratively based on Fiber. This method is mostly useful for console commands. |
+| `generateTransfers`| Generates TOs raises an exception on any error occurs. This method is useful for snippets. |
 
 ## Example Usage
 
 ```php
-$transferGeneratorFacade = new TransferGeneratorFacade();
-
-// Load Configuration
 $configPath = 'path-to-configuraration';
-$configTransfer = $transferGeneratorFacade->loadConfig($configPath);
 
-// Generate Transfer Objects
-$transferGeneratorFacade->generateTransfers();
+new TransferGeneratorFacade()->generateTransfers($configPath);
 
 ```
 
