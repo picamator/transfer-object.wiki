@@ -1,10 +1,12 @@
 # Definition Structure
 
-The Transfer Object (TO) definition is a YML file with one or multiple definitions.
+The Transfer Object (TO) definition is a `YML` file with name matching pattern `*.transfer.yml`.
+Definition file can inclide one or more TO definitions.
 
 * Each root level represents a new TO name.
 * The second level represents property names.
-* The third level represents the property type, supporting keys: `type`, `collectionType`, and `enumType`.
+* The third level represents the property type, supporting keys: `type`, `collectionType`, `enumType`, `required`.
+* One of third level key `type`, `collectionType`, `enumType` is required
 
 ## Example
 
@@ -65,15 +67,29 @@ Merchant:
     enumType: '\Picamator\Doc\Samples\TransferObject\Enum\CountryEnum'
 ```
 
-# Not Nullable
+# Required
 
-Following built-in types are not nullable:
+The `required` key doesn't support any value. It is marking property as not `null`.
+
+By default all types except:
 
 1. `ArrayObject`
 2. `array`
+3. TO collections 
 
-TO collections are not nullable as well.
+are not nullable.
 
+## Example
+
+```yml
+Merchant:
+  merchantReference:
+    type: string
+    required:
+  isActive:
+    type: bool
+    required:
+```
 
 # Union Types
 
