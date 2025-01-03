@@ -18,3 +18,12 @@ In addition to feature development, some maintenance work should be done to keep
 ## Testing
 
 1. Write additional test cases.
+
+## Security
+
+1. Fix security issues found by automatic monitoring.
+
+## Documentation
+
+1. Improving and actualizing regurally documentation
+
