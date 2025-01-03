@@ -9,15 +9,30 @@ The Transfer Object Generator is typically used via the [console command](https:
 | Method Name | Description |
 | ---| ---|
 | `getTransferGeneratorFiber`|  Generates TOs iteratively based on Fiber. This method is mostly useful for console commands. |
-| `generateTransfers`| Generates TOs raises an exception on any error occurs. This method is useful for snippets. |
+| `generateTransfersOrFail`| Generates TOs raises an exception on any error occurs. This method is useful for snippets. |
 
 ## Example Usage
 
+Method `TransferGeneratorFacadeInterface::generateTransfersOrFail()`:
+
 ```php
-$configPath = 'path-to-configuraration';
+$configPath = 'path-to-configuraration/to.generator.config.yml';
+new TransferGeneratorFacade()->generateTransfersOrFail($configPath);
 
-new TransferGeneratorFacade()->generateTransfers($configPath);
+```
 
+Method `TransferGeneratorFacadeInterface::getTransferGeneratorFiber()`:
+
+```php
+$configPath = 'path-to-configuraration/to.generator.config.yml';
+$generatorFiber = new TransferGeneratorFacade()->getTransferGeneratorFiber();
+
+$generatorTransfer = $generatorFiber->start($configPath);
+while (!$generatorFiber->isTerminated()) {
+    $generatorTransfer = $generatorFiber->resume();
+}
+
+$result = $generatorFiber->getReturn();
 ```
 
 # Definition Generator
