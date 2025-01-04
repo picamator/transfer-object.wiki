@@ -91,8 +91,8 @@ Merchant:
     required:
 ```
 
-# Union Types
+# Union and Intersection Types
 
-Union types, such as `string|bool`, are not supported.
+Union and Intersection types, such as `string|bool` or `CustomerInterface&Customer`, are not supported.
 
 
