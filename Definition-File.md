@@ -97,11 +97,11 @@ Merchant:
 
 # Advanced Usage
 
-## Multi Module TO
+## Multi-Module TO
 
-Basic definition file builds to hold all TOs in one namespace.
+The basic definition file builds to hold all Transfer Objects (TOs) in one namespace.
 
-In case each application module holds own Transfer Objects and requires cross module connection - `type` and `collectionType` should contains full namespace, optionally with namespace alias.
+In cases where each application module holds its own Transfer Objects and requires cross-module connections, the `type` and `collectionType` fields should contain the full namespace, optionally with a namespace alias.
 
 ### Example
 
@@ -110,7 +110,7 @@ Let's assume there are two TOs:
 1. `MyShop\Cart\Generated\CartTransfer`
 2. `MyShop\Customer\Generated\CustomerTransfer`
 
-and task to create a new TO `CheckoutTransfer` on `MyShop\Checkout` to hold both `CartTransfer` and `CustomerTransfer`.
+and the task is to create a new TO `CheckoutTransfer` in `MyShop\Checkout` to hold both `CartTransfer` and `CustomerTransfer`.
 
 The `MyShop\Checkout` should contain following definition file:
 
@@ -122,25 +122,25 @@ Checkout:
     type: "MyShop\\Cart\\Generated\\CartTransfer"
 ```
 
-**Important:** Namespace should be in double quote, containing full TO name **with** `Transfer` suffix.
+**Important:** The namespace should be in double quotes, containing full TO name **with**  the `Transfer` suffix.
 
-Running TO generatgion console commands build `CheckoutTransfer` with not nullable properties: `customer` and `cart`.
-Full namespace usage forces to use not nullable rule.
+Running the TO generation console commands builds `CheckoutTransfer` with **non-nullable** properties: `customer` and `cart`.
+Using the full namespace enforces the use of non-nullable rules.
 
-Alias `CustomerAlias` is helfull when there are several objects with the same name are used on TO.
+The alias `CustomerAlias` is helpful when there are multiple objects with the same name used in the TO.
 
 ## Custom TO
 
-TO supports connect custom Data Transfer Object or from 3-rd part such as Laravel DTO.
+TO supports connecting custom Data Transfer Objects or third-party DTOs such as [Spatie Laravel Data](https://packagist.org/packages/spatie/laravel-data) or [Spryker Transfer](https://packagist.org/packages/spryker/transfer).
 
-In orde to integrate custom TO two steps should be made:
+To integrate a custom TO, two steps should be followed:
 
-1. Custom TO should implement `Picamator\TransferObject\Transfer\TransferInterface` interface
-2. Optionally TO might use `Picamator\TransferObject\Transfer\DummyTransferAdapterTrait` with already implemented `TransferInterface` methods
+1. The custom TO should implement `Picamator\TransferObject\Transfer\TransferInterface` interface.
+2. Optionally, TO might use `Picamator\TransferObject\Transfer\DummyTransferAdapterTrait` with already implemented `TransferInterface` methods.
 
 ### Example
 
-Let's consider there is an custom Data Transfer Object
+Let's consider there is a custom Data Transfer Object:
 
 ```php
 
@@ -159,7 +159,7 @@ class CredentialsData
 
 ```
 
-After implementing interface and dummy trait it looks like
+After implementing the interface and dummy trait, it looks like:
 
 ```php
 use Picamator\TransferObject\Transfer\DummyTransferAdapterTrait;
@@ -181,7 +181,7 @@ class CredentialsData implements TransferInterface
 }
 ```
 
-finally custom Data Transfer Object can be registered on definition file
+Finally, the custom Data Transfer Object can be registered in the definition file:
 
 ```yml
 Customer:
