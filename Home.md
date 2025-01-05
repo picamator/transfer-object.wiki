@@ -1,12 +1,12 @@
 ![transfer-object-generator](https://github.com/user-attachments/assets/87d8b302-a6b7-44a9-8156-bb305a1b34bd)
 
-Welcome to Transfer Object (TO) Generator! 
+Welcome to the Transfer Object Generator! 
 
-This tool helps generating Transfer Objects based on well structured array or [YML definitions](https://github.com/picamator/transfer-object/wiki/Definition-File), making it easier to manage and use TOs in your PHP projects.
+This tool helps generating Transfer Objects (TO) based on [well structured array](https://github.com/picamator/transfer-object/wiki/Facade-Interfaces#definition-generator) or [YML definitions](https://github.com/picamator/transfer-object/wiki/Definition-File), making it easier to manage and use TOs in your PHP projects.
 
 # Technology Stack
 
-The TO Generator leverages modern PHP features and best practices, including:
+The TO Generator uses modern PHP features and best practices, such as:
 
 - **`PHP 8.4 Property Hooks`:** utilizes the latest PHP 8.4 property hooks feature.
 - **`FixedArray`:** uses `FixedArray` for efficient memory usage as the main storage.
@@ -17,6 +17,6 @@ The TO Generator leverages modern PHP features and best practices, including:
 # Key Features
 
 - **Generate Transfer Objects:** [console command](https://github.com/picamator/transfer-object/wiki/Command-Configuration) to generate TOs from `YML` definitions.
-- **Generate Definitions:** build [TOs Definitions](https://github.com/picamator/transfer-object/wiki/Facade-Interfaces#definition-generator) from well structured array.
-- **Supported Types:** [BakedEnums, TO Collections, and more](https://github.com/picamator/transfer-object/wiki/Definition-File).
+- **Generate Definitions:** build TOs Definitions from [well structured array](https://github.com/picamator/transfer-object/wiki/Facade-Interfaces#definition-generator).
+- **Supported Types:** BakedEnums, TO Collections, and [more](https://github.com/picamator/transfer-object/wiki/Definition-File).
 - **Docker Environment:** ready to use [Docker environment](https://github.com/picamator/transfer-object/wiki/Development-Environment) for easy contribution.
