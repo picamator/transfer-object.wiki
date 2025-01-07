@@ -117,7 +117,7 @@ The `MyShop\Checkout` should contain following definition file:
 ```yml
 Checkout:
   customer:
-    type: "MyShop\\Cart\\Generated\\CustomerTransfer as CustomerAlias"
+    type: "MyShop\\Customer\\Generated\\CustomerTransfer as CustomerAlias"
   cart:
     type: "MyShop\\Cart\\Generated\\CartTransfer"
 ```
