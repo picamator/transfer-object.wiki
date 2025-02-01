@@ -68,7 +68,15 @@ The `enumType` key supports only BakedEnum and should include Enum name with nam
 ```yml
 Merchant:
   country:
-    enumType: "\\Picamator\\Doc\\Samples\\TransferObject\\Enum\\CountryEnum"
+    enumType: "Picamator\\Doc\\Samples\\TransferObject\\Enum\\CountryEnum"
+```
+
+The `enumType` key also supports alias.
+
+```yml
+Merchant:
+  country:
+    enumType: "Picamator\\Doc\\Samples\\TransferObject\\Enum\\CountryEnum as CountryEnumAlias"
 ```
 
 ## Required
