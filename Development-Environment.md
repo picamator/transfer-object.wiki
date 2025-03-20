@@ -44,22 +44,18 @@ $ docker/sdk hook config:info
 ```
 
 # Xdebug Configuration
-Xdebug is disabled by default. To enable Xdebug, follow these steps:
+Xdebug is disabled by default. 
 
-1. **Stop Container:**
-
-```shell
-$ docker/sdk stop
-```
-
-2. **Rebuild with Xdebug Enabled:**
-```shell
-$ docker/sdk -x build
-```
-
-3. **Start the Container:**
+To enable Xdebug, execute:
 
 ```shell
-$ docker/sdk start
+$ docker/sdk -x start
 ```
+
+To enable Xdebug profiler, execute:
+
+```shell
+$ docker/sdk -xp build
+```
+
 
