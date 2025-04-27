@@ -16,7 +16,7 @@ The TO Generator uses modern PHP features and best practices, such as:
 
 # Key Features
 
-- **Generate Transfer Objects:** [console command](https://github.com/picamator/transfer-object/wiki/Command-Configuration) to generate TOs from `YML` definitions.
-- **Generate Definitions:** build TOs Definitions from [well structured array](https://github.com/picamator/transfer-object/wiki/Facade-Interfaces#definition-generator).
+- **Generate Transfer Objects:** [console command](https://github.com/picamator/transfer-object/wiki/Console-Commands#transfer-generate) to generate TOs from `YML` definitions.
+- **Generate Definitions:** [console command]([console command](https://github.com/picamator/transfer-object/wiki/Console-Commands#transfer-generate) to build TOs Definitions from well structured array.
 - **Supported Types:** BakedEnums, TO Collections, and [more](https://github.com/picamator/transfer-object/wiki/Definition-File).
 - **Docker Environment:** ready to use [Docker environment](https://github.com/picamator/transfer-object/wiki/Development-Environment) for easy contribution.
