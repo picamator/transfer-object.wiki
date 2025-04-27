@@ -69,6 +69,30 @@ $ source ~/.bashrc
 
 # Debug
 
+## Transfer Object
+
+The TO generator might fail in the middle showing the error message. The process is sucessfull when all TOs are generated.
+The TOs that was processed without errors are stay on `{path-to-generated-directory}/_tmp` preventing to break application with incomplete generation.
+
+## Definition File
+
+Each TO's dock block includes which defintiion file was used to generate it:
+
+```php
+/**
+ * Specification:
+ * - Class is automatically generated based on a definition file.
+ * - To modify it, please update the corresponding definition file and run the generator again.
+ *
+ * Note: Do not manually edit this file, as changes will be overwritten.
+ *
+ * @see /doc/samples/config/transfer-generator/definition/customer.transfer.yml Definition file path.
+ */
+final class CustomerTransfer extends AbstractTransfer
+```
+
+it helps to find faster the nessesary definition file.
+
 ## Xdebug Configuration
 Xdebug is disabled by default. 
 
