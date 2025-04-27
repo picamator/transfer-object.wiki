@@ -1,14 +1,14 @@
 ![transfer-object-generator](https://github.com/user-attachments/assets/87d8b302-a6b7-44a9-8156-bb305a1b34bd)
 
-Welcome to the Transfer Object Generator! 
+Welcome to the Symfony-compatible Transfer Object Generator! 
 
-This tool helps generating Transfer Objects (TO) based on [well structured array](https://github.com/picamator/transfer-object/wiki/Facade-Interfaces#definition-generator) or [YML definitions](https://github.com/picamator/transfer-object/wiki/Definition-File), making it easier to manage and use TOs in your PHP projects.
+This tool helps generating Transfer Objects (TO) based on well structured [array](https://github.com/picamator/transfer-object/wiki/Facade-Interfaces#definition-generator)/[json](https://github.com/picamator/transfer-object/wiki/Console-Commands#definition-generate) or [YML definitions](https://github.com/picamator/transfer-object/wiki/Definition-File), making it easier to manage and use TOs in your PHP projects.
 
 # Technology Stack
 
 The TO Generator uses modern PHP features and best practices, such as:
 
-- **`PHP 8.4`:** utilizes the latest PHP 8.4 property hooks and asymmetric visibility features.
+- **`PHP 8.4`:** utilizes the latest featuers such us property hooks and asymmetric visibility.
 - **`FixedArray`:** uses `FixedArray` for efficient memory usage as the main storage.
 - **`Fibers`:** implements fibers for interruptible execution.
 - **`Attributes`:** uses PHP attributes for TO metadata.
