@@ -43,7 +43,33 @@ $ docker/sdk hook-install
 $ docker/sdk hook config:info
 ```
 
-# Xdebug Configuration
+# Shell configuration
+
+In order to add `docker/sdk` autocomplition and its alias `ds`:
+
+1. Add to `~/.bashrc`, replacing `{project-path}` with your project path:
+
+```shell
+# source the autocompletion script
+if [ -f ~/{project-path}/docker/sdk-autocomplete.sh ]; then
+  source ~/{project-path}/docker/sdk-autocomplete.sh
+fi
+
+alias ds="docker/sdk"
+```
+
+2. Reload shell
+
+```shell
+$ source ~/.bashrc
+```
+
+3. Test alias autocompletion typing `ds` followed by `<tab>`
+4. Test sdk autocompletion typing `docker/sdk` followed by `<tab>`
+
+# Debug
+
+## Xdebug Configuration
 Xdebug is disabled by default. 
 
 To enable Xdebug, execute:
@@ -58,4 +84,21 @@ To enable Xdebug profiler, execute:
 $ docker/sdk -xp build
 ```
 
+Alternativelly Xdebug mode can be managed by `.env` 
+
+```shell
+XDEBUG_MODE=off
+```
+
+with following 
+
+```shell
+$ docker/sdk build
+```
+
+and 
+
+```shell
+$ docker/sdk start
+```
 
