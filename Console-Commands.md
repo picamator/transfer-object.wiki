@@ -1,3 +1,11 @@
+# Transfer Generate
+
+```shell
+$ ./vendor/bin/transfer-generate [-c|--configuration CONFIGURATION]
+```
+
+## Configuration
+
 The TO Generator command requires a path to a YML configuration file. Below is configuration file example:
 
 ```yml
@@ -24,3 +32,21 @@ where `${PROJECT_ROOT}` replaced automatically by environemnt variable `PROJECT_
 * **`transferNamespace`**: Specifies the namespace under which the generated Transfer Objects will be organized. This should follow the PHP namespace convention.
 * **`transferPath`**: Defines the file system path where the generated Transfer Object classes will be stored.
 * **`definitionPath`**: Indicates the directory path where the TO definition files are located. These definition files are used by the generator to create the corresponding Transfer Objects.
+
+
+# Definition Generate
+
+```shell
+$ ./vendor/bin/definition-generate
+```
+
+## Input questions
+
+Defintion generator command builds definition files based on JSON file. The JSON file is e.g. API response or payoload.
+The command includes following input questions to initiate generator.
+
+| Input Question           | Description                                             |
+| --------------------|---------------------------------------------------------|
+| `Definition directory path:` | Relative, from project directory, path where the generated definition file should be saved. |
+| `Transfer Object class name:` | What is the root TO name. |
+| `JSON file path:` | Relative, from project directory, path to the JSON file. |
