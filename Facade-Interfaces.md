@@ -43,22 +43,19 @@ To assist with writing TO definitions, you can use the `Picamator\TransferObject
 
 | Method Name | Description |
 | ---| ---|
-| `generateDefinitions` | Generates PO definition files. This method takes a TO `DefinitionGeneratorTransfer` object with two properties: `content` (an array blueprint and class name) and `definitionPath` (the path where the generated definitions will be saved). |
-
+| `generateDefinitionsOrFail` | Generates PO definition files. This method takes a TO `DefinitionGeneratorTransfer` object with two properties: `content` (an array blueprint and class name) and `definitionPath` (the path where the generated definitions will be saved). |
+| `createDefinitionGeneratorBuilder` | Creates a flow interface to build definition generator transfer, the `content` is taken from provided `JSON` file. |
 
 ## Example Usage
 
 ```php
+$generatorTransfer = new DefinitionGeneratorTransfer([
+    DefinitionGeneratorTransfer::DEFINITION_PATH => 'path-where-to-save-definitions',
+    DefinitionGeneratorTransfer::CONTENT => [
+        DefinitionGeneratorContentTransfer::CLASS_NAME => 'content-data-root-class-name',
+        DefinitionGeneratorContentTransfer::CONTENT => [], // content-data
+    ]
+]);
 
-$generatorTransfer = new DefinitionGeneratorTransfer()
-    ->fromArray([
-        DefinitionGeneratorTransfer::DEFINITION_PATH => 'path-where-to-save-definitions',
-        DefinitionGeneratorTransfer::CONTENT => [
-            DefinitionGeneratorContentTransfer::CLASS_NAME => 'content-data-root-class-name',
-            DefinitionGeneratorContentTransfer::CONTENT => [], // content-data
-        ],
-    ]);
-
-$generatedDefinitions = new DefinitionGeneratorFacade()->generateDefinitions($generatorTransfer);
-
+$generatedDefinitions = new DefinitionGeneratorFacade()->generateDefinitionsOrFail($generatorTransfer);
 ```
