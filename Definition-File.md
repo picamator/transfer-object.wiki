@@ -103,6 +103,22 @@ Merchant:
     required:
 ```
 
+## Protected
+
+The `protected` key doesn't support any value. It is marking adding asymmetric `protected(set)` visibility.
+
+### Example
+
+```yml
+Credentials:
+  login:
+    type: string
+    protected:
+  token:
+    type: string
+    protected:
+```
+
 # Advanced Usage
 
 ## Multi-Module TO
