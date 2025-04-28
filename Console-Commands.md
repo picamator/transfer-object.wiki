@@ -15,7 +15,12 @@ generator:
   definitionPath: "${PROJECT_ROOT}/transfer-object/config/definition"
 ```
 
-where `${PROJECT_ROOT}` replaced automatically by environemnt variable `PROJECT_ROOT` representing application root directory.
+where `${PROJECT_ROOT}` replaced automatically with project root path. 
+
+The project root path is resolved as:
+
+* use environment variable `PROJECT_ROOT` 
+* when environment variable is not set use current working directory [getcwd()](https://www.php.net/manual/en/function.getcwd.php).
 
 ## Configuration Keys
 
