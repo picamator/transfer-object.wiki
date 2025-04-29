@@ -2,9 +2,11 @@ Visualising is based on [C4 model](https://c4model.com/) (Context, Containers, C
 
 # Context
 
-User as application or developer are able to generate TO using console command, additionally Facade Interface methods help to build TO Definition files.
+User as application or developer are able to:
+- generate Transfer Objects (TOs) using console command or Facade method. 
+- generate Definition Files Facade using console command or Facade method.
 
-![transfer-object-c4-Context drawio](https://github.com/user-attachments/assets/6f805641-8064-467f-aa3a-c942a6731100)
+![transfer-object-c4-Context drawio](https://github.com/user-attachments/assets/02f8daf1-5f46-4ab9-95b9-d9796edcf286)
 
 # Containers
 
@@ -20,4 +22,4 @@ There are 5 main Containers:
 
 # References
 
-Diagrams are drown by https://app.diagrams.net.
+Diagrams were written by https://app.diagrams.net.
