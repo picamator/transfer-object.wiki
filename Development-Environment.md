@@ -50,11 +50,12 @@ In order to add `docker/sdk` autocomplition and its alias `ds`:
 1. Add to `~/.bashrc`, replacing `{project-path}` with your project path:
 
 ```shell
-# source the autocompletion script
-if [ -f ~/{project-path}/docker/sdk-autocomplete.sh ]; then
-  source ~/{project-path}/docker/sdk-autocomplete.sh
+# source the composer autocompletion script
+if [ -f {project-path}/docker/bash/sdk-autocomplete.sh ]; then
+  source {project-path}/docker/bash/sdk-autocomplete.sh
 fi
 
+# ds alias
 alias ds="docker/sdk"
 ```
 
@@ -64,8 +65,8 @@ alias ds="docker/sdk"
 $ source ~/.bashrc
 ```
 
-3. Test alias autocompletion typing `ds` followed by `<tab>`
-4. Test sdk autocompletion typing `docker/sdk` followed by `<tab>`
+3. Test alias autocompletion by typing `ds` followed by `<tab>`
+4. Test full command autocompletion by typing `docker/sdk` followed by `<tab>`
 
 # Debug
 
