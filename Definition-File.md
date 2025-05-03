@@ -1,9 +1,9 @@
 # Definition Structure
 
-The Transfer Object (TO) definition is a `YML` file with name matching pattern `*.transfer.yml`.
-Definition file can inclide one or more TO definitions.
+The Transfer Object definition is a `YML` file with name matching pattern `*.transfer.yml`.
+Definition file can inclide one or more Transfer Object definitions.
 
-* Each root level represents a new TO name.
+* Each root level represents a new Transfer Object name.
 * The second level represents property names.
 * The third level represents the property type, supporting keys: `type`, `collectionType`, `enumType`, `required`.
 * One of third level key `type`, `collectionType`, `enumType` is required
@@ -33,7 +33,7 @@ The `type` key supports the following PHP built-in types:
 7. `array`
 8. `ArrayObject`
 
-> The `type` key can include the name of a dependent TO (without the  `Transfer` prefix).
+> The `type` key can include the name of a dependent Transfer Oobject (without the  `Transfer` suffix).
 
 > Union and Intersection types, such as `string|bool` or `CustomerInterface&Customer`, are not supported.
 
@@ -49,7 +49,7 @@ Product:
 
 ## Collection Type
 
-The `collectionType` key should include the TO name without the Transfer prefix.
+The `collectionType` key should include the Transfer Object name without the Transfer suffix.
 
 ### Example
 
@@ -87,7 +87,7 @@ By default following types
 
 1. `ArrayObject`
 2. `array`
-3. TO collections 
+3. Transfer Object collections 
 
 are not nullable.
 
@@ -121,20 +121,20 @@ Credentials:
 
 # Advanced Usage
 
-## Multi-Module TO
+## Multi-Module Transfer Object
 
-The basic definition file builds to hold all Transfer Objects (TOs) in one namespace.
+The basic definition file builds to hold all Transfer Objects in one namespace.
 
 In cases where each application module holds its own Transfer Objects and requires cross-module connections, the `type` and `collectionType` fields should contain the full namespace, optionally with a namespace alias.
 
 ### Example
 
-Let's assume there are two TOs:
+Let's assume there are two Transfer Objects:
 
 1. `MyShop\Cart\Generated\CartTransfer`
 2. `MyShop\Customer\Generated\CustomerTransfer`
 
-and the task is to create a new TO `CheckoutTransfer` in `MyShop\Checkout` to hold both `CartTransfer` and `CustomerTransfer`.
+and the task is to create a new Transfer Object `CheckoutTransfer` in `MyShop\Checkout` to hold both `CartTransfer` and `CustomerTransfer`.
 
 The `MyShop\Checkout` should contain following definition file:
 
@@ -146,21 +146,21 @@ Checkout:
     type: "MyShop\\Cart\\Generated\\CartTransfer"
 ```
 
-**Important:** The namespace should be in double quotes, containing full TO name **with**  the `Transfer` suffix.
+**Important:** The namespace should be in double quotes, containing full Transfer Object name **with**  the `Transfer` suffix.
 
-Running the TO generation console commands builds `CheckoutTransfer` with **non-nullable** properties: `customer` and `cart`.
+Running the Transfer Object generation console commands builds `CheckoutTransfer` with **non-nullable** properties: `customer` and `cart`.
 Using the full namespace enforces the use of non-nullable rules.
 
-The alias `CustomerAlias` is helpful when there are multiple objects with the same name used in the TO.
+The alias `CustomerAlias` is helpful when there are multiple objects with the same name used in the Transfer Object.
 
-## Custom TO
+## Custom Transfer Object
 
-TO supports connecting custom Data Transfer Objects or third-party DTOs such as [Spatie Laravel Data](https://packagist.org/packages/spatie/laravel-data) or [Spryker Transfer](https://packagist.org/packages/spryker/transfer).
+Transfer Object supports connecting custom Data Transfer Objects or third-party DTOs such as [Spatie Laravel Data](https://packagist.org/packages/spatie/laravel-data) or [Spryker Transfer](https://packagist.org/packages/spryker/transfer).
 
-To integrate a custom TO, two steps should be followed:
+To integrate a custom Transfer Object, two steps should be followed:
 
-1. The custom TO should implement `Picamator\TransferObject\Transfer\TransferInterface` interface.
-2. Optionally, TO might use `Picamator\TransferObject\Transfer\DummyTransferAdapterTrait` with already implemented `TransferInterface` methods.
+1. The custom Transfer Object should implement `Picamator\TransferObject\Transfer\TransferInterface` interface.
+2. Optionally, Transfer Object might use `Picamator\TransferObject\Transfer\DummyTransferAdapterTrait` with already implemented `TransferInterface` methods.
 
 ### Example
 
