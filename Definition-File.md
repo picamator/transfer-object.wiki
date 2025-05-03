@@ -32,7 +32,7 @@ In order to use JSON schema please add un top of Definition Files path to defini
 # $schema: https://raw.githubusercontent.com/picamator/transfer-object/refs/heads/main/schema/definition.schema.json
 ```
 
-Or choise relative path from vendor directory.
+Alternatively select relative path to the vendor `{relative-path-from-definition}/vendor/picamator/transfer-object/schema/definition.schema.json` directory.
 
 # Defintion Keys
 
