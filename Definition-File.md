@@ -5,8 +5,14 @@ Definition file can inclide one or more Transfer Object definitions.
 
 * Each root level represents a new Transfer Object name.
 * The second level represents property names.
-* The third level represents the property type, supporting keys: `type`, `collectionType`, `enumType`, `required`.
-* One of third level key `type`, `collectionType`, `enumType` is required
+* The third level represents the property type, supporting keys: 
+  * `type`
+  * `collectionType`
+  * `enumType`
+  * `dateTimeType`
+  * `numberType`
+  * `required`
+  * `protected`
 
 ## Example
 
@@ -17,6 +23,16 @@ Customer:
     lastName:
         type: string
 ```
+
+# JSON Schema
+
+In order to use JSON schema please add un top of Definition Files path to definition file:
+
+```yml
+# $schema: https://raw.githubusercontent.com/picamator/transfer-object/refs/heads/main/schema/definition.schema.json
+```
+
+Or choise relative path from vendor directory.
 
 # Defintion Keys
 
@@ -77,6 +93,35 @@ The `enumType` key also supports alias.
 Merchant:
   country:
     enumType: "Picamator\\Doc\\Samples\\TransferObject\\Enum\\CountryEnum as CountryEnumAlias"
+```
+
+## DateTime Type
+
+The `dateTimeType` key supports `DateTimeInterface` implementation such us `DateTime`, `DateTimeImmutable` or any of sub-classes with namespace.
+
+### Example
+
+```yml
+Merchant:
+  createdAt:
+    dateTimeType: "DateTimeImmutable"
+  updatedAt:
+    dateTimeType: "DateTime"
+```
+
+The `dateTimeType` key also supports alias.
+
+
+## Number Type
+
+The `numberType` key supports arbitary precision mathematic class [BcMath\\Number](https://www.php.net/manual/en/class.bcmath-number.php).
+
+### Example
+
+```yml
+Product:
+  price:
+    numberType: "BcMath\\Number"
 ```
 
 ## Required
