@@ -6,7 +6,9 @@ $ ./vendor/bin/transfer-generate [-c|--configuration CONFIGURATION]
 
 ## Configuration
 
-The TO Generator command requires a path to a YML configuration file. Below is configuration file example:
+The Transfer Object Generator command requires a path to a YML configuration file. 
+
+Below is configuration file example:
 
 ```yml
 generator:
@@ -21,6 +23,16 @@ The project root path is resolved as:
 
 * use environment variable `PROJECT_ROOT` 
 * when environment variable is not set use current working directory [getcwd()](https://www.php.net/manual/en/function.getcwd.php).
+
+# JSON Schema
+
+In order to use JSON schema please add un top of Definition Files path to definition file:
+
+```yml
+# $schema: https://raw.githubusercontent.com/picamator/transfer-object/refs/heads/main/schema/config.schema.json
+```
+
+Alternatively select relative path to the vendor `{relative-path-from-definition}/vendor/picamator/transfer-object/schema/config.schema.json` directory.
 
 ## Configuration Keys
 
@@ -53,5 +65,5 @@ The command includes following input questions to initiate generator.
 | Input Question           | Description                                             |
 | --------------------|---------------------------------------------------------|
 | `Definition directory path:` | Relative, from project directory, path where the generated definition file should be saved. |
-| `Transfer Object class name:` | What is the root TO name. |
+| `Transfer Object class name:` | What is the root Tramsfer Object name. |
 | `JSON file path:` | Relative, from project directory, path to the JSON file. |
