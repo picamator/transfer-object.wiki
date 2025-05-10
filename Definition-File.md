@@ -206,8 +206,8 @@ To integrate a custom Transfer Object, follow steps should be followed:
 
 1. The custom Transfer Object should implement `Picamator\TransferObject\Transfer\TransferInterface` interface.
 2. Optionally, Transfer Object can use one of the available adapters:
-  * `Picamator\TransferObject\Transfer\DummyTransferAdapterTrait`
-  * `Picamator\TransferObject\Transfer\TransferAdapterTrait`
+   - `Picamator\TransferObject\Transfer\DummyTransferAdapterTrait`
+   - `Picamator\TransferObject\Transfer\TransferAdapterTrait`
 
 ### Example
 
@@ -257,6 +257,6 @@ Finally, the custom Data Transfer Object can be registered in the definition fil
 ```yml
 Customer:
   credentials:
-    type: "MyApp\\Customer\\TDO\\CredentialsData"
+    type: "MyShop\\Customer\\TDO\\CredentialsData"
 ```
 
