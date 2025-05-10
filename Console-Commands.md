@@ -4,6 +4,8 @@
 $ ./vendor/bin/transfer-generate [-c|--configuration CONFIGURATION]
 ```
 
+With verbosity option `-v` command shows generated transfer object names. 
+
 ## Configuration
 
 The Transfer Object Generator command requires a path to a YML configuration file. 
