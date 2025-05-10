@@ -202,10 +202,12 @@ The alias `CustomerAlias` is helpful when there are multiple objects with the sa
 
 Transfer Object supports connecting custom Data Transfer Objects or third-party DTOs such as [Spatie Laravel Data](https://packagist.org/packages/spatie/laravel-data) or [Spryker Transfer](https://packagist.org/packages/spryker/transfer).
 
-To integrate a custom Transfer Object, two steps should be followed:
+To integrate a custom Transfer Object, follow steps should be followed:
 
 1. The custom Transfer Object should implement `Picamator\TransferObject\Transfer\TransferInterface` interface.
-2. Optionally, Transfer Object might use `Picamator\TransferObject\Transfer\DummyTransferAdapterTrait` with already implemented `TransferInterface` methods.
+2. Optionally, Transfer Object can use one of the available adapters:
+  * `Picamator\TransferObject\Transfer\DummyTransferAdapterTrait`
+  * `Picamator\TransferObject\Transfer\TransferAdapterTrait`
 
 ### Example
 
@@ -255,6 +257,6 @@ Finally, the custom Data Transfer Object can be registered in the definition fil
 ```yml
 Customer:
   credentials:
-    type: "MyShop\\Customer\\TDO\\CredentialsData"
+    type: "MyApp\\Customer\\TDO\\CredentialsData"
 ```
 
