@@ -26,15 +26,13 @@ The project root path is resolved as:
 * use environment variable `PROJECT_ROOT` 
 * when environment variable is not set use current working directory [getcwd()](https://www.php.net/manual/en/function.getcwd.php).
 
-# JSON Schema
+## Schema
 
-In order to use JSON schema please add un top of Definition Files path to definition file:
+In order to use schema please add on the top of configuratiton file following:
 
 ```yml
-# $schema: https://raw.githubusercontent.com/picamator/transfer-object/refs/heads/main/schema/config.schema.json
+# $schema: https://raw.githubusercontent.com/picamator/transfer-object/main/schema/config.schema.json
 ```
-
-Alternatively select relative path to the vendor `{relative-path-from-definition}/vendor/picamator/transfer-object/schema/config.schema.json` directory.
 
 ## Configuration Keys
 
