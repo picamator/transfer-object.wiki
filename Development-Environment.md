@@ -74,13 +74,13 @@ $ source ~/.bashrc
 
 The Transfer Object generator might fail in the middle showing the error message. The process is successful when all Transfer Objects are generated.
 
-The Transfer Objects firstly generated on the directory `{path-to-transfer-object-directory}/_tmp` preventing to break the application with incomplete generation. In case of error the temporary directory automtically cleaned up.
+The Transfer Objects are generated on the directory `{path-to-transfer-object-directory}/_tmp` preventing breaking the application on failure. In case of an error, the temporary directory is automatically cleaned up.
 
 > Important: in critical errors the temporary directory is not cleared.
 
 ## Definition File
 
-Each Transfer Objects' dock block includes path to the definition file:
+Each Transfer Objects' dock block includes a path to the definition file:
 
 ```php
 /**
