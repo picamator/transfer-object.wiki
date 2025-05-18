@@ -1,4 +1,4 @@
-In addition to the Transfer Object (TO) console command, there are Facade Interfaces that can be used directly in your project or scripts.
+In addition to the Transfer Object console command, there are Facade Interfaces that can be used directly in your project or scripts.
 
 # Transfer Object Generator
 
@@ -8,8 +8,9 @@ The Transfer Object Generator is typically used via the [console command](https:
 
 | Method Name | Description |
 | ---| ---|
-| `getTransferGeneratorFiber`|  Generates TOs iteratively based on Fiber. This method is mostly useful for console commands. |
-| `generateTransfersOrFail`| Generates TOs raises an exception on any error occurs. This method is useful for snippets. |
+| `getTransferGeneratorFiber`|  Generates Transfer Objects iteratively based on Fiber. The Fiber start accepts the path to the Transfer Object configuration file. |
+| `getTransferGeneratorBulkFiber`|  Generates Transfer Objects iteratively based on Fiber. The Fiber start accepts the path to the Transfer Object configuration file list. |
+| `generateTransfersOrFail`| Generates Transfer Objects raises an exception on any error that occurs. This method is useful for snippets. |
 
 ## Example Usage
 
@@ -44,7 +45,7 @@ To assist with writing TO definitions, you can use the `Picamator\TransferObject
 | Method Name | Description |
 | ---| ---|
 | `generateDefinitionsOrFail` | Generates PO definition files. This method takes a TO `DefinitionGeneratorTransfer` object with two properties: `content` (an array blueprint and class name) and `definitionPath` (the path where the generated definitions will be saved). |
-| `createDefinitionGeneratorBuilder` | Creates a flow interface to build definition generator transfer, the `content` is taken from provided `JSON` file. |
+| `createDefinitionGeneratorBuilder` | Creates a flow interface to build definition generator transfer, the `content` is taken from the provided `JSON` file. |
 
 ## Example Usage
 
