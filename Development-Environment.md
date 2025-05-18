@@ -1,5 +1,5 @@
 # Docker
-The Transfer Object (TO) repository includes a development environment facilitated by a Docker SDK shell script.
+The Transfer Object repository includes a development environment facilitated by a Docker SDK shell script.
 
 To view all available commands and arguments (e.g., `phpunit`, `phpstan`, etc.), run the following command:
 
@@ -8,7 +8,7 @@ $ docker/sdk
 ```
 
 # Project Installation
-To begin working with the Transfer Object (TO) project, please ensure you have [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) installed on your system.
+To begin working with the Transfer Object project, please ensure you have [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) installed on your system.
 
 Follow these steps to set up the project:
 
@@ -72,12 +72,15 @@ $ source ~/.bashrc
 
 ## Transfer Object
 
-The TO generator might fail in the middle showing the error message. The process is sucessfull when all TOs are generated.
-The TOs that was processed without errors are stay on `{path-to-generated-directory}/_tmp` preventing to break application with incomplete generation.
+The Transfer Object generator might fail in the middle showing the error message. The process is successful when all Transfer Objects are generated.
+
+The Transfer Objects firstly generated on the directory `{path-to-transfer-object-directory}/_tmp` preventing to break the application with incomplete generation. In case of error the temporary directory automtically cleaned up.
+
+> Important: in critical errors the temporary directory is not cleared.
 
 ## Definition File
 
-Each TO's dock block includes which defintiion file was used to generate it:
+Each Transfer Objects' dock block includes path to the definition file:
 
 ```php
 /**
@@ -92,7 +95,7 @@ Each TO's dock block includes which defintiion file was used to generate it:
 final class CustomerTransfer extends AbstractTransfer
 ```
 
-it helps to find faster the nessesary definition file.
+It helps to find faster the necessary definition file.
 
 ## Xdebug Configuration
 Xdebug is disabled by default. 
@@ -109,7 +112,7 @@ To enable Xdebug profiler, execute:
 $ docker/sdk -xp build
 ```
 
-Alternativelly Xdebug mode can be managed by `.env` 
+Alternatively Xdebug mode can be managed by `.env` 
 
 ```shell
 XDEBUG_MODE=off
