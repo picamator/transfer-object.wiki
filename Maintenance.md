@@ -25,5 +25,8 @@ In addition to feature development, some maintenance work should be done to keep
 
 ## Documentation
 
-1. Improving and actualizing regurally documentation
+1. Improving and actualizing wiki documentation
+2. Actualising Facade dock blocks
+3. Actaulising console command description and help
+4. Updating readme
 
