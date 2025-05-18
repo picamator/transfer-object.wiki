@@ -1,6 +1,6 @@
 # Transfer Generate
 
-This command generates Transfer Objects based on YML definitions.
+This command generates Transfer Objects based on configuration file in YML format.
 
 ```shell
 $ ./vendor/bin/transfer-generate [-c|--configuration CONFIGURATION]
@@ -54,7 +54,7 @@ In order to use schema please add on the top of configuratiton file following:
 
 # Transfer Generate Bulk
 
-This command generates Transfer Objects based on configuration list.
+This command generates Transfer Objects from definition files specified by multiple configuration files listed in a TXT file.
 
 ```shell
 $ ./vendor/bin/transfer-generate-bulk [-b|--bulk BULK]
@@ -81,7 +81,7 @@ Where `"*.config.yml"` is a configuration file pattern.
 
 # Definition Generate
 
-This command allows you to generate Transfer Object definition files based on a JSON file as a blueprint.
+This command generates Transfer Object definition files based on a JSON file as a blueprint.
 
 ```shell
 $ ./vendor/bin/definition-generate
@@ -94,6 +94,6 @@ The command includes following input questions to initiate generator.
 
 | Input Question           | Description                                             |
 | --------------------|---------------------------------------------------------|
-| `Definition directory path:` | Relative, from project directory, path where the generated definition file should be saved. |
-| `Transfer Object class name:` | What is the root Tramsfer Object name. |
-| `JSON file path:` | Relative, from project directory, path to the JSON file. |
+| `Definition directory path` | Relative, from project directory, path where the generated definition file should be saved. |
+| `Transfer Object class name` | What is the root Tramsfer Object name. |
+| `JSON local path or url` | Relative, from project directory, path to the JSON file or url. |
