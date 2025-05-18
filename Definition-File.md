@@ -1,7 +1,7 @@
 # Definition Structure
 
 The Transfer Object definition is a `YML` file with name matching pattern `*.transfer.yml`.
-Definition file can inclide one or more Transfer Object definitions.
+Definition file can include one or more Transfer Object definitions.
 
 * Each root level represents a new Transfer Object name.
 * The second level represents property names.
