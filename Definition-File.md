@@ -1,11 +1,12 @@
 # Definition Structure
 
 The Transfer Object definition is a `YML` file with name matching pattern `*.transfer.yml`.
-Definition file can include one or more Transfer Object definitions.
+
+Definition file can include one or more Transfer Object definitions:
 
 * Each root level represents a new Transfer Object name.
 * The second level represents property names.
-* The third level represents the property type, supporting keys: 
+* The third level represents the property type and supporting keys: 
   * `type`
   * `collectionType`
   * `enumType`
@@ -26,7 +27,7 @@ Customer:
 
 # Schema
 
-In order to use schema please add on the top of Definition Files following:
+In order to use schema please add on the top of definition files the following:
 
 ```yml
 # $schema: https://raw.githubusercontent.com/picamator/transfer-object/main/schema/definition.schema.json
@@ -38,18 +39,18 @@ In order to use schema please add on the top of Definition Files following:
 
 The `type` key supports the following PHP built-in types:
 
-1. `bool`
-2. `true`
-3. `false`
-4. `int`
-5. `float`
-6. `string`
-7. `array`
-8. `ArrayObject`
+* `bool`
+* `true`
+* `false`
+* `int`
+* `float`
+* `string`
+* `array`
+* `ArrayObject`
 
-> The `type` key can include the name of a dependent Transfer Oobject (without the  `Transfer` suffix).
+> The `type` key can include the name of the embeded Transfer Object (without the `Transfer` suffix).
 
-> Union and Intersection types, such as `string|bool` or `CustomerInterface&Customer`, are not supported.
+> Union e.g `string|bool` and Intersection types e.g. `CustomerInterface&Customer`, are not supported.
 
 ### Example
 
@@ -63,7 +64,7 @@ Product:
 
 ## Collection Type
 
-The `collectionType` key should include the Transfer Object name without the Transfer suffix.
+The `collectionType` key should include the Transfer Object name without the `Transfer` suffix.
 
 ### Example
 
@@ -75,7 +76,7 @@ Agent:
 
 ## Enum Type
 
-The `enumType` key supports only BakedEnum and should include Enum name with namespace.
+The `enumType` key supports only `BakedEnum` and should include `BakedEnum` name with a namespace.
 
 ### Example
 
@@ -95,7 +96,7 @@ Merchant:
 
 ## DateTime Type
 
-The `dateTimeType` key supports `DateTimeInterface` implementation such us `DateTime`, `DateTimeImmutable` or any of sub-classes with namespace.
+The `dateTimeType` key supports `DateTimeInterface` implementation such us `DateTime`, `DateTimeImmutable`, or any of the sub-classes with namespace.
 
 ### Example
 
@@ -107,12 +108,12 @@ Merchant:
     dateTimeType: "DateTime"
 ```
 
-The `dateTimeType` key also supports alias.
+The `dateTimeType` key also supports aliases.
 
 
 ## Number Type
 
-The `numberType` key supports arbitary precision mathematic class [BcMath\\Number](https://www.php.net/manual/en/class.bcmath-number.php).
+The `numberType` key supports arbitrary precision mathematic class [BcMath\\Number](https://www.php.net/manual/en/class.bcmath-number.php).
 
 ### Example
 
@@ -124,15 +125,13 @@ Product:
 
 ## Required
 
-The `required` key doesn't support any value. It is marking property as not `null`.
+The `required` key doesn't have any value. It is marking a property as not `null`.
 
-By default following types
+By default the following types are not nullable:
 
-1. `ArrayObject`
-2. `array`
-3. Transfer Object collections 
-
-are not nullable.
+* `ArrayObject`
+* `array`
+* Transfer Object collections 
 
 ### Example
 
@@ -148,7 +147,7 @@ Merchant:
 
 ## Protected
 
-The `protected` key doesn't support any value. It is marking adding asymmetric `protected(set)` visibility.
+The `protected` key doesn't have any value. It is adding asymmetric `protected(set)` visibility.
 
 ### Example
 
@@ -166,7 +165,7 @@ Credentials:
 
 ## Multi-Module Transfer Object
 
-The basic definition file builds to hold all Transfer Objects in one namespace.
+The basic definition file is built to hold all Transfer Objects in one namespace.
 
 In cases where each application module holds its own Transfer Objects and requires cross-module connections, the `type` and `collectionType` fields should contain the full namespace, optionally with a namespace alias.
 
@@ -179,7 +178,7 @@ Let's assume there are two Transfer Objects:
 
 and the task is to create a new Transfer Object `CheckoutTransfer` in `MyShop\Checkout` to hold both `CartTransfer` and `CustomerTransfer`.
 
-The `MyShop\Checkout` should contain following definition file:
+The `MyShop\Checkout` should contain the following definition file:
 
 ```yml
 Checkout:
@@ -200,7 +199,7 @@ The alias `CustomerAlias` is helpful when there are multiple objects with the sa
 
 Transfer Object supports connecting custom Data Transfer Objects or third-party DTOs such as [Spatie Laravel Data](https://packagist.org/packages/spatie/laravel-data) or [Spryker Transfer](https://packagist.org/packages/spryker/transfer).
 
-To integrate a custom Transfer Object, follow steps should be followed:
+To integrate a custom Transfer Object, the steps should be followed:
 
 1. The custom Transfer Object should implement `Picamator\TransferObject\Transfer\TransferInterface` interface.
 2. Optionally, Transfer Object can use one of the available adapters:
