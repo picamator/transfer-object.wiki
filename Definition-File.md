@@ -76,7 +76,7 @@ Agent:
 
 ## Enum Type
 
-The `enumType` key supports only `BakedEnum` and should include `BakedEnum` name with a namespace.
+The `enumType` key supports only `BakedEnum` and should include fully-qualified class name.
 
 ### Example
 
@@ -96,7 +96,7 @@ Merchant:
 
 ## DateTime Type
 
-The `dateTimeType` key supports `DateTimeInterface` implementation such us `DateTime`, `DateTimeImmutable`, or any of the sub-classes with namespace.
+The `dateTimeType` key supports `DateTimeInterface` implementation such us `DateTime`, `DateTimeImmutable`, or any of the sub-classes with fully-qualified class name.
 
 ### Example
 
