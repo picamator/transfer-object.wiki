@@ -20,4 +20,4 @@ The Transfer Object Generator uses modern PHP features and best practices, such 
 - **Generate Transfer Objects:** [console command](https://github.com/picamator/transfer-object/wiki/Console-Commands#transfer-generate) to generate Transfer Objects from `YML` definitions.
 - **Generate Definitions:** [console command](https://github.com/picamator/transfer-object/wiki/Console-Commands#transfer-generate) to build Transfer Objects Definitions from well structured array.
 - **Supported Types:** BakedEnums, Transfer Object Collections, and [more](https://github.com/picamator/transfer-object/wiki/Definition-File).
-- **Docker Environment:** ready to use [Docker environment](https://github.com/picamator/transfer-object/wiki/Development-Environment) for easy contribution.
+- **Docker Environment:** ready to use [Docker SDK](https://github.com/picamator/transfer-object/wiki/Development-Environment) for easy contribution.
