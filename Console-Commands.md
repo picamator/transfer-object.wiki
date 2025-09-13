@@ -41,9 +41,9 @@ In order to use schema please add on the top of the configuratiton file the foll
 | Key Name            | Description                                             |
 | --------------------|---------------------------------------------------------|
 | `generator`         | The root configuration element.                         |
-| `transferNamespace` | The namespace for the generated Transfer Objects (TOs). |
-| `transferPath`      | The path where the generated TOs will be saved.         |
-| `definitionPath`    | The path where the TO definitions are located.          |
+| `transferNamespace` | The namespace for the generated Transfer Objects.       |
+| `transferPath`      | The path where the generated Transfer Objects will be saved.         |
+| `definitionPath`    | The path where the Transfer Object definitions are located.          |
 
 ## Key Descriptions
 
