@@ -65,9 +65,9 @@ Product:
 
 Where `Details` is a Transfer Object name.
 
-### Dock-block
+### DocBlock
 
-For types `array` and `ArrayObject` dock-block syntax supported:
+For the types `array` and `ArrayObject` DocBlock syntax supported:
 
 * `array<bool>`
 * `array<int,bool>`
@@ -85,7 +85,6 @@ For types `array` and `ArrayObject` dock-block syntax supported:
 * `array<int,mixed>`
 * `array<string,mixed>`
 * `array<string,array<int,string>>`
-* `ArrayObject`
 * `ArrayObject<bool>`
 * `ArrayObject<int,bool>`
 * `ArrayObject<string,bool>`
@@ -103,7 +102,7 @@ For types `array` and `ArrayObject` dock-block syntax supported:
 * `ArrayObject<string,mixed>`
 * `ArrayObject<string,array<int,string>>`
 
-The list above is an example, basically any text between `<>` is allowed.
+Basically any text between `<>` is allowed.
 
 ## Collection Type
 
