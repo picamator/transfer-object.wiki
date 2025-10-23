@@ -203,6 +203,32 @@ Credentials:
     protected:
 ```
 
+# Attributes
+
+The key `attributes` is an array where each of element is fully-qualified property attribute class name.
+
+### Example
+
+```yml
+Customer:
+  email:
+    type: string
+    attributes:
+      - "\\Symfony\\Component\\Validator\\Constraints\\NotBlank"
+      - "\\Symfony\\Component\\Validator\\Constraints\\Email"
+```
+
+For [Symfony validation](https://github.com/symfony/validator) shortcut can be used `sf-assert:`.
+
+```yml
+Customer:
+  email:
+    type: string
+    attributes:
+      - "sf-assert:NotBlank"
+      - "sf-assert:Email"
+```
+
 # Advanced Usage
 
 ## Multi-Module Transfer Object
