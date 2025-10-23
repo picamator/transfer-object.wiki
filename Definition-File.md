@@ -14,6 +14,7 @@ Definition file can include one or more Transfer Object definitions:
   * `numberType`
   * `required`
   * `protected`
+  * `attributes`
 
 ## Example
 
@@ -61,6 +62,48 @@ Product:
   details:
     type: Details
 ```
+
+Where `Details` is a Transfer Object name.
+
+### Dock-block
+
+For types `array` and `ArrayObject` dock-block syntax supported:
+
+* `array<bool>`
+* `array<int,bool>`
+* `array<string,bool>`
+* `array<int>`
+* `array<int,int>`
+* `array<string,int>`
+* `array<float>`
+* `array<int,float>`
+* `array<string,float>`
+* `array<string>`
+* `array<int,string>`
+* `array<string,string>`
+* `array<mixed>`
+* `array<int,mixed>`
+* `array<string,mixed>`
+* `array<string,array<int,string>>`
+* `ArrayObject`
+* `ArrayObject<bool>`
+* `ArrayObject<int,bool>`
+* `ArrayObject<string,bool>`
+* `ArrayObject<int>`
+* `ArrayObject<int,int>`
+* `ArrayObject<string,int>`
+* `ArrayObject<float>`
+* `ArrayObject<int,float>`
+* `ArrayObject<string,float>`
+* `ArrayObject<string>`
+* `ArrayObject<int,string>`
+* `ArrayObject<string,string>`
+* `ArrayObject<mixed>`
+* `ArrayObject<int,mixed>`
+* `ArrayObject<string,mixed>`
+* `ArrayObject<string,array<int,string>>`
+
+The list above is an example, basically any text between `<>` is allowed.
 
 ## Collection Type
 
