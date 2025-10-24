@@ -271,8 +271,8 @@ To integrate a custom Transfer Object, the steps should be followed:
 
 1. The custom Transfer Object should implement `Picamator\TransferObject\Transfer\TransferInterface` interface.
 2. Optionally, Transfer Object can use one of the available adapters:
-   - `Picamator\TransferObject\Transfer\DummyTransferAdapterTrait`
-   - `Picamator\TransferObject\Transfer\TransferAdapterTrait`
+   - `Picamator\TransferObject\Transfer\Adapter\DummyTransferAdapterTrait`
+   - `Picamator\TransferObject\Transfer\Adapter\TransferAdapterTrait`
 
 ### Example
 
@@ -298,7 +298,7 @@ class CredentialsData
 After implementing the interface and dummy trait, it looks like:
 
 ```php
-use Picamator\TransferObject\Transfer\DummyTransferAdapterTrait;
+use Picamator\TransferObject\Transfer\Adapter\DummyTransferAdapterTrait;
 use Picamator\TransferObject\Transfer\TransferInterface;
 
 class CredentialsData implements TransferInterface
