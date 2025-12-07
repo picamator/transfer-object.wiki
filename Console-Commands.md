@@ -50,7 +50,7 @@ In order to use schema please add on the top of the configuratiton file the foll
 * **`generator`**: This is the root element of the configuration file. It groups all configuration options related to the Transfer Object Generator.
 * **`transferNamespace`**: Specifies the namespace under which the generated Transfer Objects will be organized. This should follow the PHP namespace convention.
 * **`transferPath`**: Defines the file system path where the generated Transfer Object classes will be stored.
-* **`definitionPath`**: Indicates the directory path where the Transfer Object definition files are located. These definition files are used by the generator to create the corresponding Transfer Objects.
+* **`definitionPath`**: Indicates the directory path where the Transfer Object definition files are located. These definition files are used by the generator to create the corresponding Transfer Objects. The definition file size should be less then `10 MB`.
 
 # Transfer Generate Bulk
 
