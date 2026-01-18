@@ -80,7 +80,7 @@ The Transfer Objects are generated on the directory `{path-to-transfer-object-di
 
 ## Definition File
 
-Each Transfer Objects' dock block includes a path to the definition file:
+Each Transfer Objects' includes doc-block with path to the definition file:
 
 ```php
 /**
@@ -92,7 +92,6 @@ Each Transfer Objects' dock block includes a path to the definition file:
  *
  * @see /doc/samples/config/transfer-generator/definition/customer.transfer.yml Definition file path.
  */
-final class CustomerTransfer extends AbstractTransfer
 ```
 
 It helps to find faster the necessary definition file.
