@@ -139,7 +139,7 @@ $ docker/sdk -x start
 To enable Xdebug profiler, execute:
 
 ```shell
-$ docker/sdk -xp build
+$ docker/sdk -xp start
 ```
 
 Alternatively Xdebug mode can be managed by `.env` 
@@ -151,12 +151,5 @@ XDEBUG_MODE=off
 with following 
 
 ```shell
-$ docker/sdk build
-```
-
-and 
-
-```shell
 $ docker/sdk start
 ```
-
