@@ -6,7 +6,9 @@ This command generates Transfer Objects based on the configuration file in YML f
 $ ./vendor/bin/transfer-generate [-c|--configuration CONFIGURATION]
 ```
 
-With the verbosity option `-v` command shows generated transfer object names. 
+With the verbosity option `-v` command shows generated transfer object names.
+
+_Note_: In the Contributor Development Environment, the console command is located at a different path. See the Transfer Object Generator section of the [Development Environment guide](https://github.com/picamator/transfer-object/wiki/Development-Environment#transfer-object-generator).
 
 ## Configuration
 
@@ -86,6 +88,8 @@ This command generates Transfer Object definition files based on a JSON file as 
 ```shell
 $ ./vendor/bin/definition-generate
 ```
+
+_Note_: In the Contributor Development Environment, the console command is located at a different path. See the Definition File Generator section of the [Development Environment guide](https://github.com/picamator/transfer-object/wiki/Development-Environment#definition-file).
 
 ## Input questions
 
