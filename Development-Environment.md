@@ -78,7 +78,7 @@ To see how the Transfer Object generator works, please follow the steps below:
 2. Run the console command to generate Transfer objects:
 
 ```shell
-docker/sdk to-generate ./examples/config/transfer-generator/generator.config.yml
+$ docker/sdk to-generate ./examples/config/transfer-generator/generator.config.yml
 ```
 
 3. Check the generated Transfer objects in: `examples/Generated/TransferGenerator`
@@ -88,7 +88,7 @@ _Note_: The example `examples/try-transfer-generator.php` shows how to generate 
 To open the project's Docker shell you can run:
 
 ```shell
-docker/sdk cli
+$ docker/sdk cli
 ```
 
 ## Definition Generator
@@ -96,7 +96,7 @@ docker/sdk cli
 To see how the Definition generator works, please run command bellow:
 
 ```shell
-docker/sdk df-generate
+$ docker/sdk df-generate
 ```
 
 # Debug
