@@ -8,7 +8,7 @@ $ ./vendor/bin/transfer-generate [-c|--configuration CONFIGURATION]
 
 With the verbosity option `-v` command shows generated transfer object names.
 
-_Note_: In the Contributor Development Environment, the console command is located at a different path. See the Demo section of the [Development Environment](/Development-Environment#demo) guide.
+_Note_: In the Contributor Development Environment, the console command is located at a different path. See the Demo section of the [Development Environment](/picamator/transfer-object/wiki/Development-Environment#demo) guide.
 
 ## Configuration
 
