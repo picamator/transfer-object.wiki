@@ -78,7 +78,7 @@ To see how the Transfer Object generator works, please follow the steps below:
 2. Run the console command to generate Transfer objects:
 
 ```shell
-docker/sdk composer transfer-generate -- "-c ./examples/config/transfer-generator/generator.config.yml"
+docker/sdk to-generate ./examples/config/transfer-generator/generator.config.yml
 ```
 
 3. Check the generated Transfer objects in: `examples/Generated/TransferGenerator`
