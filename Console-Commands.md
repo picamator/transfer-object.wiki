@@ -8,7 +8,7 @@ $ ./vendor/bin/transfer-generate [-c|--configuration CONFIGURATION]
 
 With the verbosity option `-v` command shows generated transfer object names.
 
-_Note_: In the Contributor Development Environment, the console command is located at a different path. See the Transfer Object Generator section of the [Development Environment](https://github.com/picamator/transfer-object/wiki/Development-Environment#transfer-object-generator) guide.
+_Note_: In the Contributor Development Environment, the console command is located at a different path. See the Demo section of the [Development Environment](https://github.com/picamator/transfer-object/wiki/Development-Environment#demo) guide.
 
 ## Configuration
 
@@ -89,7 +89,7 @@ This command generates Transfer Object definition files based on a JSON file as 
 $ ./vendor/bin/definition-generate
 ```
 
-_Note_: In the Contributor Development Environment, the console command is located at a different path. See the Definition File Generator section of the [Development Environment](https://github.com/picamator/transfer-object/wiki/Development-Environment#definition-generator) guide.
+_Note_: In the Contributor Development Environment, the console command is located at a different path. See the Demo section of the [Development Environment](https://github.com/picamator/transfer-object/wiki/Development-Environment#demo) guide.
 
 ## Input questions
 
