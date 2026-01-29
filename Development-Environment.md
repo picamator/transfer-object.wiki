@@ -70,7 +70,7 @@ $ source ~/.bashrc
 
 # Demo
 
-## Transfer Object Generator
+## Transfer Generate
 
 To see how the Transfer Object generator works, please follow the steps below:
 
@@ -105,7 +105,45 @@ or the same by composer:
 $ composer transfer-generate -- -c ./examples/config/transfer-generator/generator.config.yml
 ```
 
-## Definition Generator
+## Transfer Generate Bulk
+
+The Transfer Object Bulk generator can be run as:
+
+```shell
+$ docker/sdk to-generate-bulk [BULK]
+```
+
+where `[BULK]` is a path to the configuration bulk file.
+
+For instance, internally project uses bulk file located at `./var/config/config.list.txt` running the command above without argument will fallback to the internal project bulk file. 
+
+It is the same as running:
+
+```shell
+$ docker/sdk to-generate-bulk ./var/config/config.list.txt
+```
+
+Alternatively Transfer Object Bulk generator can be run directly from container:
+
+1. Open container cli:
+
+```shell
+$ docker/sdk cli
+```
+
+2. Run the generator command:
+
+```shell
+$ ./bin/transfer-generate-bulk -b ./var/config/config.list.txt
+```
+
+or the same by composer:
+
+```shell
+$ composer composer transfer-generate-bulk -- -b ./var/config/config.list.txt
+```
+
+## Definition Generate
 
 To see how the Definition generator works, please run command bellow:
 
