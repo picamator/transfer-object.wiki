@@ -93,13 +93,13 @@ Alternatively Transfer Object generator can be run directly from container:
 $ docker/sdk cli
 ```
 
-2. Run the generator command
+2. Run the generator command:
 
 ```shell
 $ ./bin/transfer-generate -c ./examples/config/transfer-generator/generator.config.yml
 ```
 
-or the same by composer
+or the same by composer:
 
 ```shell
 $ composer transfer-generate -- -c ./examples/config/transfer-generator/generator.config.yml
@@ -121,13 +121,13 @@ Alternatively Definition generator can be run directly from container:
 $ docker/sdk cli
 ```
 
-2. Run the generator command
+2. Run the generator command:
 
 ```shell
 $ ./bin/definition-generate
 ```
 
-or the same by composer
+or the same by composer:
 
 ```shell
 $ composer definition-generate
