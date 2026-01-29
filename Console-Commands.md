@@ -8,11 +8,7 @@ $ ./vendor/bin/transfer-generate [-c|--configuration CONFIGURATION]
 
 With the verbosity option `-v` command shows generated transfer object names.
 
-In the Contributor [Development Environment](https://github.com/picamator/transfer-object/wiki/Development-Environment), the console command is located at a different path.
-
-```shell
-$ docker/sdk to-generate [CONFIGURATION]
-```
+In Contributor Development Environment, `docker/sdk`, the command executes in different way, please follow [Development Environment#Demo](https://github.com/picamator/transfer-object/wiki/Development-Environment#demo) for more details.
 
 ## Configuration
 
@@ -66,11 +62,8 @@ This command generates Transfer Objects from definition files specified by multi
 $ ./vendor/bin/transfer-generate-bulk [-b|--bulk BULK]
 ```
 
-In the Contributor [Development Environment](https://github.com/picamator/transfer-object/wiki/Development-Environment), the console command is located at a different path.
+In Contributor Development Environment, `docker/sdk`, the command executes in different way, please follow [Development Environment#Demo](https://github.com/picamator/transfer-object/wiki/Development-Environment#demo) for more details.
 
-```shell
-$ docker/sdk to-generate-bulk [BULK]
-```
 
 ## Bulk
 
@@ -99,11 +92,7 @@ This command generates Transfer Object definition files based on a JSON file as 
 $ ./vendor/bin/definition-generate
 ```
 
-In the Contributor [Development Environment](https://github.com/picamator/transfer-object/wiki/Development-Environment), the console command is located at a different path.
-
-```shell
-$ docker/sdk df-generate
-```
+In Contributor Development Environment, `docker/sdk`, the command executes in different way, please follow [Development Environment#Demo](https://github.com/picamator/transfer-object/wiki/Development-Environment#demo) for more details.
 
 ## Input questions
 
