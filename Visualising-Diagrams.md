@@ -22,4 +22,4 @@ There are 5 main Containers:
 
 # References
 
-Diagrams were written by https://app.diagrams.net.
+The Diagrams were drawn by https://app.diagrams.net.
