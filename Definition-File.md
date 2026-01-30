@@ -49,8 +49,10 @@ The `type` key supports the following PHP built-in types:
 * `array`
 * `ArrayObject`
 
+> [!TIP]
 > The `type` key can include the name of the embeded Transfer Object (without the `Transfer` suffix).
 
+> [!WARNING]
 > Union e.g `string|bool` and Intersection types e.g. `CustomerInterface&Customer`, are not supported.
 
 ### Example
@@ -102,7 +104,8 @@ For the types `array` and `ArrayObject` DocBlock syntax supported:
 * `ArrayObject<string,mixed>`
 * `ArrayObject<string,array<int,string>>`
 
-Basically any text between `<>` is allowed.
+> [!TIP]
+> Basically any text between `<>` is allowed.
 
 ## Collection Type
 
