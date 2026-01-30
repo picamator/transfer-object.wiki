@@ -8,7 +8,7 @@ This tool helps generate Transfer Objects based on well-structured [array](https
 
 The Transfer Object Generator uses modern PHP features and best practices, such as:
 
-- **`PHP 8.4`:** utilizes the latest features such as property hooks and asymmetric visibility.
+- **`PHP 8.5`:** utilizes the latest features such as property hooks and asymmetric visibility.
 - **`FixedArray`:** uses `FixedArray` for efficient memory usage as the main storage.
 - **`Fibers`:** implements fibers for interruptible execution.
 - **`Attributes`:** uses PHP attributes for Transfer Object metadata.
