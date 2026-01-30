@@ -1,8 +1,8 @@
-In addition to the Transfer Object console command, there are Facade Interfaces that can be used directly in your project or scripts.
+In addition to [Console Commands](https://github.com/picamator/transfer-object/wiki/Command-Configuration), there are Facade Interfaces that can be used directly in your project or scripts.
 
 # Transfer Object Generator
 
-The Transfer Object Generator is typically used via the [console command](https://github.com/picamator/transfer-object/wiki/Command-Configuration). However, in some cases, such as testing, you may need to run custom scripts. For this purpose, you can use the  `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface`.
+To generate Transfer Objects, you can use the `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface`.
 
 ## Methods
 
@@ -38,7 +38,9 @@ $result = $generatorFiber->getReturn();
 
 # Definition Generator
 
-To assist with writing TO definitions, you can use the `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface`. This interface allows you to create TO definitions based on arrays, such as decoded JSON API responses.
+To assist with writing Transfer Object definitions, you can use the `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface`. 
+
+This interface allows you to create Transfer Oobject definitions based on arrays, such as decoded JSON API responses.
 
 ## Methods
 
