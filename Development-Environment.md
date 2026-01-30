@@ -8,7 +8,8 @@ $ docker/sdk
 ```
 
 # Project Installation
-To begin working with the Transfer Object project, please ensure you have [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) installed on your system.
+> [!IMPORTANT]
+> To begin working with the Transfer Object project, please ensure you have [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) installed on your system.
 
 Follow these steps to set up the project:
 
@@ -202,7 +203,8 @@ Each Transfer Objects' includes doc-block with path to the definition file:
 It helps to find faster the necessary definition file.
 
 ## Xdebug Configuration
-Xdebug is disabled by default. 
+> [!NOTE]
+> Xdebug is disabled by default. 
 
 To enable Xdebug, execute:
 
