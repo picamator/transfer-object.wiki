@@ -69,6 +69,40 @@ $ source ~/.bashrc
 3. Test alias autocompletion by typing `ds` followed by `<tab>`
 4. Test full command autocompletion by typing `docker/sdk` followed by `<tab>`
 
+# Helper Snippets
+
+## Actualize Definition Schema
+
+To actualize `definition.schema.json` with new Symfony constrains attributes, following shell script should be executed:
+
+```shell
+#!/bin/bash
+
+# Configuration
+DIRECTORY="vendor/symfony/validator/Constraints"
+PREFIX="sf-assert:"
+
+# Check if directory exists
+if [ ! -d "$DIRECTORY" ]; then
+    echo "Error: Directory $DIRECTORY not found."
+    exit 1
+fi
+
+# Search for PHP files containing the Attribute marker
+# Sort the results
+# Extract the filename without extension
+# Prepend the prefix and wrap in JSON format
+grep -l "#\[\\\\Attribute(" "$DIRECTORY"/*.php | xargs -I {} basename {} .php | sort | sed "s/.*/{ \"const\": \"$PREFIX&\" },/"
+```
+
+## Actulise Configuration File List
+
+To actualise the configuration list `var/config/config.list.txt` following command should be executed:
+
+```shell
+$ find . -type f -name "*.config.yml" > ./var/config/config.list.txt
+```
+
 # Demo
 
 ## Transfer Generate
