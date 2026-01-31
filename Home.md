@@ -2,7 +2,7 @@
 
 Welcome to the Symfony-compatible Transfer Object Generator! 
 
-This tool helps generate Transfer Objects based on well-structured [array](https://github.com/picamator/transfer-object/wiki/Facade-Interfaces#definition-generator)/[json](https://github.com/picamator/transfer-object/wiki/Console-Commands#definition-generate) or [YML definitions](https://github.com/picamator/transfer-object/wiki/Definition-File), making it easier to manage and use Transfer Objects in your PHP projects.
+This tool helps generate Transfer Objects based on well-structured [Array](https://github.com/picamator/transfer-object/wiki/Facade-Interfaces#definition-generator)/[JSON](https://github.com/picamator/transfer-object/wiki/Console-Commands#definition-generate) or [YML definitions](https://github.com/picamator/transfer-object/wiki/Definition-File), making it easier to manage and use Transfer Objects in your PHP projects.
 
 # Technology Stack
 
