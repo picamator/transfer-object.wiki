@@ -18,6 +18,7 @@ In addition to feature development, some maintenance work should be done to keep
 ## Testing
 
 1. Write additional test cases.
+2. Update the `DefinitionGenerator` API-Response Data.
 
 ## Security
 
@@ -25,8 +26,8 @@ In addition to feature development, some maintenance work should be done to keep
 
 ## Documentation
 
-1. Improving and actualizing wiki documentation
-2. Actualising Facade doc blocks
-3. Actaulising console command description and help
-4. Updating readme
+1. Improve and actualize wiki documentation.
+2. Actualise Facade's Doc Blocks.
+3. Actaulise console command description and help.
+4. Update readme, especially Usage Tests urls.
 
