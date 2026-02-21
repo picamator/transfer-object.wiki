@@ -11,34 +11,22 @@ $ docker/sdk
 > [!IMPORTANT]
 > To begin working with the Transfer Object project, please ensure you have [Docker](https://docs.docker.com/engine/install/) and [Docker Compose](https://docs.docker.com/compose/install/) installed on your system.
 
-Follow these steps to set up the project:
-
-1. **Build Containers:**
+Execute command bellow to install the Project:
 
 ```shell
-$ docker/sdk build
+$ docker/sdk install
 ```
 
-2. **Run Container in Background:**
+# CaptainHook Installation
 
-```shell
-$ docker/sdk start
-````
-
-3. **Install Composer Dependencies:**
-
-```shell
-$ docker/sdk composer install
-```
-
-4. **Install CaptainHook:**
-[CaptainHook](https://github.com/captainhookphp/captainhook) is a Git hook library for PHP projects.
+> [!note]
+> [CaptainHook](https://github.com/captainhookphp/captainhook) is a Git hook library for PHP projects.
 
 ```shell
 $ docker/sdk hook-install
 ```
 
-5. **Verify CaptainHook Installation:**
+Verify CaptainHook Installation:
 
 ```shell
 $ docker/sdk hook config:info
