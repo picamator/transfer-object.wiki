@@ -107,3 +107,6 @@ The command includes following input questions to initiate generator.
 | `Definition directory path` | Relative, from the project directory, a path where the generated definition file should be saved. |
 | `Transfer Object class name` | What is the root Transfer Object name. |
 | `JSON local path or url` | Relative, from the project directory, the path to the JSON file or url. The file size shold be less then `10 MB`. |
+
+> [!tip]
+> Use environment variable `PICAMATOR_TRANSFER_OBJECT_MAX_FILE_SIZE_MB` to overwrite the file size limit.
