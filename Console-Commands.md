@@ -28,8 +28,8 @@ Where `${PROJECT_ROOT}` replaced automatically with project root path.
 
 The project root path is resolved as:
 
-* use environment variable `PROJECT_ROOT` 
-* when the environment variable is not set use the current working directory [getcwd()](https://www.php.net/manual/en/function.getcwd.php).
+* environment variable `PICAMATOR_TRANSFER_OBJECT_PROJECT_ROOT` 
+* current working directory [getcwd()](https://www.php.net/manual/en/function.getcwd.php), when the environment variable is not set.
 
 ## Schema
 
