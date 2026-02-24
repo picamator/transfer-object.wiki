@@ -55,6 +55,9 @@ In order to use schema please add on the top of the configuratiton file the foll
 * **`transferPath`**: Defines the file system path where the generated Transfer Object classes will be stored.
 * **`definitionPath`**: Indicates the directory path where the Transfer Object definition files are located. These definition files are used by the generator to create the corresponding Transfer Objects. The definition file size should be less then `10 MB`.
 
+> [!tip]
+> Use environment variable `PICAMATOR_TRANSFER_OBJECT_MAX_FILE_SIZE_MB` to overwrite the definition file size limit.
+
 # Transfer Generate Bulk
 
 This command generates Transfer Objects from definition files specified by multiple configuration files listed in a TXT file.
@@ -109,4 +112,4 @@ The command includes following input questions to initiate generator.
 | `JSON local path or url` | Relative, from the project directory, the path to the JSON file or url. The file size shold be less then `10 MB`. |
 
 > [!tip]
-> Use environment variable `PICAMATOR_TRANSFER_OBJECT_MAX_FILE_SIZE_MB` to overwrite the file size limit.
+> Use environment variable `PICAMATOR_TRANSFER_OBJECT_MAX_FILE_SIZE_MB` to overwrite the JSON file size limit.
