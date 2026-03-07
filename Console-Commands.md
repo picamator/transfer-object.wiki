@@ -65,7 +65,7 @@ $ ./vendor/bin/transfer-generate-bulk [-b|--bulk BULK]
 > In Contributor Development Environment, `docker/sdk`, the command executes in different way, please follow [Development Environment#Demo](https://github.com/picamator/transfer-object/wiki/Development-Environment#demo) for more details.
 
 
-## Bulk
+## Bulk Option
 
 The bulk option requires the path to the TXT files, each line of which contains the path to an individual Transfer Object configuration.
 
