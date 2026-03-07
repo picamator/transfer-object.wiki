@@ -27,7 +27,7 @@ In addition to feature development, some maintenance work should be done to keep
 ## Documentation
 
 1. Improve and actualize wiki documentation.
-2. Actualise Facade's Doc Blocks.
-3. Actaulise console command description and help.
-4. Update readme, especially Usage Tests urls.
+2. Actualise Facade's DocBlocks.
+3. Actualise console command description and help.
+4. Update README.md and AGENTS.md.
 
