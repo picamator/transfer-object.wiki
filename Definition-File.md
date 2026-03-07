@@ -34,7 +34,7 @@ In order to use schema please add on the top of definition files the following:
 # $schema: https://raw.githubusercontent.com/picamator/transfer-object/main/schema/definition.schema.json
 ```
 
-# Defintion Keys
+# Definition Keys
 
 ## Type
 
