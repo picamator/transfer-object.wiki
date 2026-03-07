@@ -201,10 +201,10 @@ $ composer definition-generate
 
 The Transfer Object generator might fail in the middle showing the error message. The process is successful when all Transfer Objects are generated.
 
-The Transfer Objects are generated on the directory `{path-to-transfer-object-directory}/_tmp` preventing breaking the application on failure. In case of an error, the temporary directory is automatically cleaned up.
+The Transfer Objects are generated on the directory `{path-to-transfer-object-directory}/_tmp/{uuid}` preventing breaking the application on failure. In case of validation error, the temporary directory is automatically deleted.
 
 > [!CAUTION]
-> In case of critical errors the temporary directory is not cleared.
+> In case of critical errors the temporary directory migh not be deleted.
 
 ## Definition File
 
