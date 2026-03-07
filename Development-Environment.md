@@ -59,7 +59,7 @@ $ source ~/.bashrc
 
 # Helper Snippets
 
-## Actualize Definition Schema
+## Definition Schema
 
 To actualize `definition.schema.json` with new Symfony constrains attributes, following shell script should be executed:
 
@@ -83,7 +83,7 @@ fi
 grep -l "#\[\\\\Attribute(" "$DIRECTORY"/*.php | xargs -I {} basename {} .php | sort | sed "s/.*/{ \"const\": \"$PREFIX&\" },/"
 ```
 
-## Actulise Configuration File List
+## Configuration File List
 
 To actualise the configuration list `var/config/config.list.txt` following command should be executed:
 
