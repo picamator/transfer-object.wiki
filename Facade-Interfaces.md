@@ -2,7 +2,7 @@ In addition to [Console Commands](https://github.com/picamator/transfer-object/w
 
 # Transfer Object Generator
 
-To generate Transfer Objects, you can use the `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface`.
+Alternativelly to console command, facade `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface` can be used to generate Transfer Objects.
 
 ## Methods
 
@@ -38,15 +38,15 @@ $result = $generatorFiber->getReturn();
 
 # Definition Generator
 
-To assist with writing Transfer Object definitions, you can use the `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface`. 
+Alternativelly to console command, facade `Picamator\TransferObject\TransferGenerator\TransferGeneratorFacadeInterface` can be used to generate definition files. 
 
-This interface allows you to create Transfer Oobject definitions based on arrays, such as decoded JSON API responses.
+This interface allows you to create Transfer Object definitions based on arrays, such as decoded JSON API responses.
 
 ## Methods
 
 | Method Name | Description |
 | ---| ---|
-| `generateDefinitionsOrFail` | Generates PO definition files. This method takes a TO `DefinitionGeneratorTransfer` object with two properties: `content` (an array blueprint and class name) and `definitionPath` (the path where the generated definitions will be saved). |
+| `generateDefinitionsOrFail` | Generates Transfer Object definition files. This method takes a Transfer Object `DefinitionGeneratorTransfer` object with two properties: `content` (an array blueprint and class name) and `definitionPath` (the path where the generated definitions will be saved). |
 | `createDefinitionGeneratorBuilder` | Creates a flow interface to build definition generator transfer, the `content` is taken from the provided `JSON` file. |
 
 ## Example Usage
